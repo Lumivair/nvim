@@ -1,0 +1,3 @@
+pacman: neovim git fzf ripgrep fd base-devel cmake ninja clang llvm rust-analyzer wl-clipboard ttf-jetbrains-mono-nerd tree-sitter-cli
+
+yay: cmake-language-server
